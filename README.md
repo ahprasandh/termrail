@@ -4,6 +4,8 @@ A workspace sidebar for the **native macOS Terminal.app**. TermRail does no term
 it is a translucent rail on the left of the screen that groups Terminal windows into workspaces
 and drives them through AppleScript. Terminal itself (profiles, ⌘T, scrollback, Ctrl+R) is untouched.
 
+![TermRail: workspaces in a sidebar beside Terminal.app](docs/illustration.svg)
+
 - **Workspace = a group of tabs.** One window's tabs can belong to different workspaces
   (e.g. window 1 tabs 1–2 → "api", tabs 3–7 → "web"), and a workspace can span windows.
 - **Search:** the box at the top of the rail (or ⌃⌥F) filters all tabs by name, folder, program,
