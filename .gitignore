@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+build.noindex/
+*.app
+*.zip
+debug.log
+*.log
+.swiftpm/
+xcuserdata/
